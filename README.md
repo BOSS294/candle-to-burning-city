@@ -35,17 +35,6 @@ The project was created to be recorded directly from a desktop terminal and shar
 
 **[Watch the 10-second Instagram Reel →](https://www.instagram.com/reel/DgNyK4GMbRu/)**
 
-GitHub sanitizes README HTML and does not run Instagram's JavaScript embed script. The link above is therefore the reliable way to view the Reel from this page. To embed it on a separate website, use Instagram's Embed option or the minimal snippet below:
-
-```html
-<blockquote
-  class="instagram-media"
-  data-instgrm-permalink="https://www.instagram.com/reel/DgNyK4GMbRu/"
-  data-instgrm-version="14">
-</blockquote>
-<script async src="https://www.instagram.com/embed.js"></script>
-```
-
 ## The Sequence
 
 The animation is designed around a fast, approximately 10-second visual progression.

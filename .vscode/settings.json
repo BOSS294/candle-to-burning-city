@@ -1,0 +1,7 @@
+{
+  "code-runner.executorMap": {
+    "python": "cmd /c start \"LET THE WORLD BURN\" cmd /k py -3 -u"
+  },
+  "code-runner.respectShebang": false,
+  "code-runner.runInTerminal": true
+}
